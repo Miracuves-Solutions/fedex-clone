@@ -1,11 +1,11 @@
 # Fedex Clone — White-Label Last-Mile Logistics & Parcel Delivery Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxedex.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/fedex-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/fedex-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/fedex-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/fedex-clone/#features)
 
-**MXEdex** is a production-ready, white-label Fedex clone: a complete last-mile logistics platform with shipper, courier, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Fedex clone: a complete last-mile logistics platform with shipper, courier, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🚚 **See it running before you talk to anyone.** Live shipper app, courier app, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/fedex-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Shipper App | [mas.mimeld.com](https://mas.mimeld.com) | Schedule pickup, track, pay, RTO |
-| 🌐 Web Booking | [mxedex.mimeld.com](https://mxedex.mimeld.com) | Bulk shipping, label printing, analytics |
+| 🌐 Web Booking | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Bulk shipping, label printing, analytics |
 | 🚚 Courier App | [Solution page → Demo](https://miracuves.com/fedex-clone#demo) | Pickups, routes, deliveries, POD, payouts |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/fedex-clone#demo) | Couriers, zones, rates, fraud, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/fedex-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/fedex-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom logistics platforms run $80k–$350k and 5–10 months. A proven white-la
 ## 📚 Resources
 
 - 📖 [Fedex Clone — Full Solution Page](https://miracuves.com/fedex-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Logistics App Cost in 2026?](https://miracuves.com/fedex-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Fedex Clone Script in 2026](https://miracuves.com/fedex-clone/blog/) features, pricing & launch guide
-- 🧠 [NDR Engine: How to Cut Failed-Delivery Rates in Half](https://miracuves.com/fedex-clone/blog/) AI triages, RTO math
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/fedex-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Logistics App Cost in 2026?](https://miracuves.com/fedex-clone#features) pricing breakdown & what's included
+- 📝 [Best Fedex Clone Script in 2026](https://miracuves.com/fedex-clone#features) features, pricing & launch guide
+- 🧠 [NDR Engine: How to Cut Failed-Delivery Rates in Half](https://miracuves.com/fedex-clone#features) AI triages, RTO math
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/fedex-clone#faq) every claim we make, verified
+- 💻 [Fedex Clone — Technical Stack](https://miracuves.com/fedex-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Fedex Clone — How It Works / User Flow](https://miracuves.com/fedex-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom logistics platforms run $80k–$350k and 5–10 months. A proven white-la
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/fedex-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/fedex-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: fedex clone, fedex clone script, logistics, parcel delivery, courier, white label Shiprocket, multi-carrier shipping, Flutter logistics, Node.js delivery*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Fedex Clone
-{MX_NAME}         MXEdex
+{MX_NAME}         MXDemo
 {CATEGORY}        Last-Mile Logistics & Parcel Delivery Platform
-{DEMO_WEB}        mxedex.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $2,899
 {SLUG}            fedex-clone
 {SOLUTION_URL}    https://miracuves.com/fedex-clone/
